@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "watch-dial"
+version = "0.1.0"
+description = "Mathematical 3D-printed watch dials for multi-head translucent RGB dithering on Snapmaker U1"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+    "numpy-stl>=3.0",
+]
+
+[project.scripts]
+watch-dial = "watch_dial.cli:main"

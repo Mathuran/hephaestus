@@ -1,0 +1,67 @@
+# ---- OS / editor ----
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# ---- Claude Code local state ----
+.claude/settings.local.json
+.claude/worktrees/
+
+# ---- Python (e.g. watch-dial) ----
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+
+# ---- Node (e.g. web CAD labs) ----
+node_modules/
+npm-debug.log*
+.parcel-cache/
+.vite/
+
+# ---- Slicer / CAD temp, backup & cache files ----
+*.3mf.bak
+*.stl.bak
+*.gcode.bak
+*.autosave
+*.scad.bak
+*.FCBak
+*.fcstd1
+*.blend1
+*.blend2
+*.skp~
+.orca_cache/
+Auto_Backup/
+*.tmp
+*.lock
+~$*
+
+# ---- Large / regenerable print artifacts ----
+# G-code is machine-specific and regenerated from the slicer project.
+*.gcode
+*.bgcode
+*.gco
+# Timelapses, print photos/videos dumps
+*.mp4
+*.mov
+*.MOV
+
+# ---- Secrets ----
+.env
+.env.*
+!.env.example
+
+# NOTE: source files (.scad, .py, .js, .f3d, .step) and final printable
+# models (.stl, .3mf) ARE tracked on purpose. See AGENTS.md.
